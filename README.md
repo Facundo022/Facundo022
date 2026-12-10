@@ -21,22 +21,16 @@
 
 ![MySQL](https://img.shields.io/badge/Mysql%20-%20black?logo=Mysql&link=https%3A%2F%2Fwww.mysql.com%2Fproducts%2Fworkbench%2F)
 ![SQLite](https://img.shields.io/badge/SQLite%20-%20black?logo=SQLite&link=https%3A%2F%2Fwww.sqlite.org%2F)
-![BigQuery](https://img.shields.io/badge/BigQuery%20-%20black?logo=BigQuery)
-![Big Data](https://img.shields.io/badge/BigData%20-%20black?logo=BigData)
 
 ![Tableau](https://img.shields.io/badge/tableau%20-%20black?logo=tableau&link=https%3A%2F%2Fwww.tableau.com%2Fes-es)
 ![PowerBI](https://img.shields.io/badge/PowerBI%20-%20black?logo=PowerBI&link=https%3A%2F%2Fpowerbi.microsoft.com%2Fes-es%2Fdesktop%2F)
 
 ![Docker](https://img.shields.io/badge/Docker%20-%20black?logo=Docker&link=https%3A%2F%2Fwww.docker.com%2F)
-![Apache_Hadoop](https://img.shields.io/badge/Apache%20Hadoop%20-%20black?logo=Apache%20Hadoop&link=https%3A%2F%2Fhadoop.apache.org%2F)
-![Apache_Hive](https://img.shields.io/badge/Apache%20Hive%20-%20black?logo=Apache%20Hive&link=https%3A%2F%2Fhive.apache.org%2F)
-![Apache_Spark](https://img.shields.io/badge/apache%20spark%20-%20black?logo=apache%20spark&link=https%3A%2F%2Fspark.apache.org%2F)
 
 ![Git](https://img.shields.io/badge/git%20-%20black?logo=git&link=https%3A%2F%2Fgit-scm.com%2F)
 ![GitHub](https://img.shields.io/badge/github%20-%20black?logo=github&link=https%3A%2F%2Fgithub.com%2F)
 ![Jupyter](https://img.shields.io/badge/jupyter%20-%20black?logo=jupyter&link=https%3A%2F%2Fjupyter.org%2F)
 ![Visual_Studio_Code](https://img.shields.io/badge/VSCode%20-%20black?logo=visualstudiocode&link=https%3A%2F%2Fcode.visualstudio.com%2F)
-![AWS](https://img.shields.io/badge/AWS%20-%20black?logo=amazonaws&link=https%3A%2F%2Faws.amazon.com%2Fes%2F)
 
 
 ### &nbsp;About me
